@@ -1,0 +1,2871 @@
+{
+  "owner": false,
+  "updated_at": "2026-12-10T00:07:17.441074+08:00",
+  "live_url": "https://meter-b88e03bae56dd727.kaizenchen.chatgpt.site",
+  "building": {
+    "date_views": [
+      {
+        "date": "2026-10-31",
+        "overview": null,
+        "overviews": [
+          {
+            "date": "2026-10-31",
+            "photo": "assets/bdb020b47ecb5ee269e3.jpg"
+          },
+          {
+            "date": "2026-10-31",
+            "photo": "assets/c82d05401bb447abcf6b.jpg"
+          }
+        ],
+        "overview_status": "代表照待核對",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2026-10-31",
+              "raw": 12136,
+              "cumulative": null,
+              "display": "12136",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/167b191016519a1ddc25.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-10-31",
+                "raw": 12136,
+                "cumulative": null,
+                "display": "12136",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/167b191016519a1ddc25.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-10-31",
+                "raw": 12136,
+                "cumulative": null,
+                "display": "12136",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/c82d05401bb447abcf6b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-10-31",
+                "raw": 12136,
+                "cumulative": null,
+                "display": "12136",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/bdb020b47ecb5ee269e3.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2026-10-31",
+              "raw": 13831,
+              "cumulative": null,
+              "display": "13831",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/f9a2c41af7d066c09ec7.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-10-31",
+                "raw": 13831,
+                "cumulative": null,
+                "display": "13831",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/f9a2c41af7d066c09ec7.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-10-31",
+                "raw": 13831,
+                "cumulative": null,
+                "display": "13831",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/c82d05401bb447abcf6b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-10-31",
+                "raw": 13831,
+                "cumulative": null,
+                "display": "13831",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/bdb020b47ecb5ee269e3.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-10-05",
+        "overview": null,
+        "overviews": [
+          {
+            "date": "2026-10-05",
+            "photo": "assets/28eaa95a67d97e8c8cbe.jpg"
+          },
+          {
+            "date": "2026-10-05",
+            "photo": "assets/8aa8bcf2762baeb92a3f.jpg"
+          }
+        ],
+        "overview_status": "代表照待核對",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2026-10-05",
+              "raw": 11702,
+              "cumulative": null,
+              "display": "11702",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/3dd8c898889f427bfb9f.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-10-05",
+                "raw": 11702,
+                "cumulative": null,
+                "display": "11702",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3dd8c898889f427bfb9f.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-10-05",
+                "raw": 12025,
+                "cumulative": null,
+                "display": "12025",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/0c63779704a2655b9f4a.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-10-05",
+                "raw": 11702,
+                "cumulative": null,
+                "display": "11702",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/28eaa95a67d97e8c8cbe.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-10-05",
+                "raw": 12025,
+                "cumulative": null,
+                "display": "12025",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/8aa8bcf2762baeb92a3f.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2026-10-05",
+              "raw": 13100,
+              "cumulative": null,
+              "display": "13100",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/7a004891007c860411d8.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2026-10-05",
+                "raw": 13100,
+                "cumulative": null,
+                "display": "13100",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/7a004891007c860411d8.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-10-05",
+                "raw": 13667,
+                "cumulative": null,
+                "display": "13667",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/95c99bcc4e84538d544d.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-10-05",
+                "raw": 13667,
+                "cumulative": null,
+                "display": "13667",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/8aa8bcf2762baeb92a3f.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-10-05",
+                "raw": 13100,
+                "cumulative": null,
+                "display": "13100",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/28eaa95a67d97e8c8cbe.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-07-20",
+        "overview": null,
+        "overviews": [
+          {
+            "date": "2026-07-20",
+            "photo": "assets/8e5eb5f54f47d1d5cce9.jpg"
+          },
+          {
+            "date": "2026-07-20",
+            "photo": "assets/aa5b59b2613d1b049354.jpg"
+          }
+        ],
+        "overview_status": "代表照待核對",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2026-07-20",
+              "raw": 11702,
+              "cumulative": null,
+              "display": "11702",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/3da6c0d865a54436706d.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-07-20",
+                "raw": 11702,
+                "cumulative": null,
+                "display": "11702",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3da6c0d865a54436706d.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-07-20",
+                "raw": 11702,
+                "cumulative": null,
+                "display": "11702",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/276636b469afac83742e.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-07-20",
+                "raw": 11702,
+                "cumulative": null,
+                "display": "11702",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/8e5eb5f54f47d1d5cce9.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-07-20",
+                "raw": 11702,
+                "cumulative": null,
+                "display": "11702",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/aa5b59b2613d1b049354.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2026-07-20",
+              "raw": 13100,
+              "cumulative": null,
+              "display": "13100",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/f8703f300a93359313cb.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2026-07-20",
+                "raw": 13100,
+                "cumulative": null,
+                "display": "13100",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/f8703f300a93359313cb.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-07-20",
+                "raw": 13100,
+                "cumulative": null,
+                "display": "13100",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/8627bee66a66371f2903.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-07-20",
+                "raw": 13100,
+                "cumulative": null,
+                "display": "13100",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/8e5eb5f54f47d1d5cce9.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              },
+              {
+                "date": "2026-07-20",
+                "raw": 13100,
+                "cumulative": null,
+                "display": "13100",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/aa5b59b2613d1b049354.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-04-05",
+        "overview": {
+          "date": "2026-04-05",
+          "photo": "assets/cb00f77e1111a8817334.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2026-04-05",
+              "raw": 11256,
+              "cumulative": null,
+              "display": "11256",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/3bfceed92f0d95e030db.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2026-04-05",
+                "raw": 11256,
+                "cumulative": null,
+                "display": "11256",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3bfceed92f0d95e030db.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2026-04-05",
+                "raw": 11256,
+                "cumulative": null,
+                "display": "11256",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/cb00f77e1111a8817334.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2026-04-05",
+              "raw": 12469,
+              "cumulative": null,
+              "display": "12469",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/391b19a3198f6e1848f1.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-04-05",
+                "raw": 12469,
+                "cumulative": null,
+                "display": "12469",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/391b19a3198f6e1848f1.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2026-04-05",
+                "raw": 12469,
+                "cumulative": null,
+                "display": "12469",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/cb00f77e1111a8817334.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2025-07-03",
+        "overview": null,
+        "overviews": [
+          {
+            "date": "2025-07-03",
+            "photo": "assets/5acbab966acba9e5638b.jpg"
+          },
+          {
+            "date": "2025-07-03",
+            "photo": "assets/14fd869b9c5dd0dbc557.jpg"
+          }
+        ],
+        "overview_status": "代表照待核對",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2025-07-03",
+              "raw": 9919,
+              "cumulative": null,
+              "display": "9919",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/82cb5cfcc024531087ec.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2025-07-03",
+                "raw": 9919,
+                "cumulative": null,
+                "display": "9919",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/82cb5cfcc024531087ec.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2025-07-03",
+                "raw": 9919,
+                "cumulative": null,
+                "display": "9919",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/14fd869b9c5dd0dbc557.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              },
+              {
+                "date": "2025-07-03",
+                "raw": null,
+                "cumulative": null,
+                "display": "",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/5acbab966acba9e5638b.jpg",
+                "note": "讀數待辨識；整數位數待核；表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2025-07-03",
+              "raw": 11004,
+              "cumulative": null,
+              "display": "11004",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/718c2403343368863a98.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2025-07-03",
+                "raw": 11004,
+                "cumulative": null,
+                "display": "11004",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/718c2403343368863a98.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2025-07-03",
+                "raw": 11004,
+                "cumulative": null,
+                "display": "11004",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/14fd869b9c5dd0dbc557.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              },
+              {
+                "date": "2025-07-03",
+                "raw": 11004,
+                "cumulative": null,
+                "display": "11004",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/5acbab966acba9e5638b.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2025-06-23",
+        "overview": {
+          "date": "2025-06-23",
+          "photo": "assets/54c69e441f5005f24c4b.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2025-06-23",
+              "raw": 9878,
+              "cumulative": null,
+              "display": "9878",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/8bb88f262f64d637ccca.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2025-06-23",
+                "raw": 9878,
+                "cumulative": null,
+                "display": "9878",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/8bb88f262f64d637ccca.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2025-06-23",
+                "raw": 9878,
+                "cumulative": null,
+                "display": "9878",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/54c69e441f5005f24c4b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2025-06-23",
+              "raw": 10948,
+              "cumulative": null,
+              "display": "10948",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/b895ab08d0cb602dfa8b.jpg",
+              "note": "表號待核；累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2025-06-23",
+                "raw": 10948,
+                "cumulative": null,
+                "display": "10948",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/b895ab08d0cb602dfa8b.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2025-06-23",
+                "raw": 10948,
+                "cumulative": null,
+                "display": "10948",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/54c69e441f5005f24c4b.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2025-01-03",
+        "overview": {
+          "date": "2025-01-03",
+          "photo": "assets/ab02a6074d90bd59bb84.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2025-01-03",
+              "raw": 9220,
+              "cumulative": null,
+              "display": "9220",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/3c15beea2318b312da18.jpg",
+              "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2025-01-03",
+                "raw": 9220,
+                "cumulative": null,
+                "display": "9220",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3c15beea2318b312da18.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2025-01-03",
+                "raw": 9220,
+                "cumulative": null,
+                "display": "9220",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/ab02a6074d90bd59bb84.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2025-01-03",
+              "raw": 10159,
+              "cumulative": null,
+              "display": "10159",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/17e38b41fe2b395b28c8.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2025-01-03",
+                "raw": 10159,
+                "cumulative": null,
+                "display": "10159",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/17e38b41fe2b395b28c8.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2025-01-03",
+                "raw": 10159,
+                "cumulative": null,
+                "display": "10159",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/ab02a6074d90bd59bb84.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2024-10-09",
+        "overview": null,
+        "overviews": [],
+        "overview_status": "無當日整體照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2024-10-09",
+              "raw": 8927,
+              "cumulative": null,
+              "display": "8927",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/fa7f0113bd247aea9d07.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2024-10-09",
+                "raw": 8927,
+                "cumulative": null,
+                "display": "8927",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/fa7f0113bd247aea9d07.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2024-10-09",
+                "raw": null,
+                "cumulative": null,
+                "display": "8970–8979",
+                "confirmed": false,
+                "range": [
+                  8970,
+                  8979
+                ],
+                "event_kind": "一般抄表",
+                "photo": "assets/3a45f396d8d94172365d.jpg",
+                "note": "讀數待辨識；累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2024-10-09",
+              "raw": 9808,
+              "cumulative": null,
+              "display": "9808",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/3a45f396d8d94172365d.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2024-10-09",
+                "raw": 9808,
+                "cumulative": null,
+                "display": "9808",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3a45f396d8d94172365d.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2024-10-09",
+                "raw": 9808,
+                "cumulative": null,
+                "display": "9808",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/4c3d85b5a1ac2b19d78d.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2024-07-05",
+        "overview": {
+          "date": "2024-07-05",
+          "photo": "assets/adffaaac2ee159985c8b.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2024-07-05",
+              "raw": 8539,
+              "cumulative": null,
+              "display": "8539",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/7e6d0cbb9cf2b21ecc7e.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2024-07-05",
+                "raw": 8539,
+                "cumulative": null,
+                "display": "8539",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/7e6d0cbb9cf2b21ecc7e.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2024-07-05",
+                "raw": 8539,
+                "cumulative": null,
+                "display": "8539",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/adffaaac2ee159985c8b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2024-07-05",
+              "raw": 9228,
+              "cumulative": null,
+              "display": "9228",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/86a93aa70cfcfc32f018.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2024-07-05",
+                "raw": 9228,
+                "cumulative": null,
+                "display": "9228",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/86a93aa70cfcfc32f018.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2024-07-05",
+                "raw": 9228,
+                "cumulative": null,
+                "display": "9228",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/adffaaac2ee159985c8b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              },
+              {
+                "date": "2024-07-05",
+                "raw": 92,
+                "cumulative": null,
+                "display": "92",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/7e6d0cbb9cf2b21ecc7e.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2024-01-04",
+        "overview": null,
+        "overviews": [],
+        "overview_status": "無當日整體照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2024-01-04",
+              "raw": 7834,
+              "cumulative": null,
+              "display": "7834",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/bfb0e6e14230275f58b9.jpg",
+              "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2024-01-04",
+                "raw": 7834,
+                "cumulative": null,
+                "display": "7834",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/bfb0e6e14230275f58b9.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2024-01-04",
+                "raw": 7834,
+                "cumulative": null,
+                "display": "7834",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/d36ae92a6db5a898889f.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2024-01-04",
+              "raw": 8198,
+              "cumulative": null,
+              "display": "8198",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/bfb0e6e14230275f58b9.jpg",
+              "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2024-01-04",
+                "raw": 8198,
+                "cumulative": null,
+                "display": "8198",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/bfb0e6e14230275f58b9.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2024-01-04",
+                "raw": 8198,
+                "cumulative": null,
+                "display": "8198",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/fdaa7019ca801254379a.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2023-10-21",
+        "overview": {
+          "date": "2023-10-21",
+          "photo": "assets/3437aea920989f2a9b10.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2023-10-21",
+              "raw": 7546,
+              "cumulative": null,
+              "display": "7546",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/1d81f569d8dad759a64b.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-10-21",
+                "raw": 7546,
+                "cumulative": null,
+                "display": "7546",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/1d81f569d8dad759a64b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-10-21",
+                "raw": 7546,
+                "cumulative": null,
+                "display": "7546",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/f45765f1a685e4482855.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-10-21",
+                "raw": 7546,
+                "cumulative": null,
+                "display": "7546",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/4c5fc1fb54bcf38ab8c9.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-10-21",
+                "raw": 7546,
+                "cumulative": null,
+                "display": "7546",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3437aea920989f2a9b10.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2023-10-21",
+              "raw": 7822,
+              "cumulative": null,
+              "display": "7822",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/1d81f569d8dad759a64b.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2023-10-21",
+                "raw": 7822,
+                "cumulative": null,
+                "display": "7822",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/1d81f569d8dad759a64b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2023-10-21",
+                "raw": 7822,
+                "cumulative": null,
+                "display": "7822",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/f45765f1a685e4482855.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2023-10-21",
+                "raw": 7822,
+                "cumulative": null,
+                "display": "7822",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/6fc0d2714210e1e4b4bb.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-10-21",
+                "raw": 7822,
+                "cumulative": null,
+                "display": "7822",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/3437aea920989f2a9b10.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2023-06-30",
+        "overview": {
+          "date": "2023-06-30",
+          "photo": "assets/49bdc89ac655b7c18b1b.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2023-06-30",
+              "raw": 7154,
+              "cumulative": null,
+              "display": "7154",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/a78935d947d727edb166.jpg",
+              "note": "表號待核；累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-06-30",
+                "raw": 7154,
+                "cumulative": null,
+                "display": "7154",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/a78935d947d727edb166.jpg",
+                "note": "表號待核；累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-06-30",
+                "raw": 7154,
+                "cumulative": null,
+                "display": "7154",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/49bdc89ac655b7c18b1b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2023-06-30",
+              "raw": 7560,
+              "cumulative": null,
+              "display": "7560",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/9b8c2579221c84b50b29.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-06-30",
+                "raw": 7560,
+                "cumulative": null,
+                "display": "7560",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/9b8c2579221c84b50b29.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-06-30",
+                "raw": 7560,
+                "cumulative": null,
+                "display": "7560",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/49bdc89ac655b7c18b1b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2023-04-30",
+        "overview": {
+          "date": "2023-04-30",
+          "photo": "assets/77d1ed5f11aef8806f34.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2023-04-30",
+              "raw": 6385,
+              "cumulative": null,
+              "display": "6385",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/374a3fdfc327ee7d1ec4.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-04-30",
+                "raw": 6385,
+                "cumulative": null,
+                "display": "6385",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/374a3fdfc327ee7d1ec4.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-04-30",
+                "raw": 6385,
+                "cumulative": null,
+                "display": "6385",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/77d1ed5f11aef8806f34.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "low"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2023-04-30",
+              "raw": 7390,
+              "cumulative": null,
+              "display": "7390",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/5f9a652bad90f2fee972.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-04-30",
+                "raw": 7390,
+                "cumulative": null,
+                "display": "7390",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/5f9a652bad90f2fee972.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              },
+              {
+                "date": "2023-04-30",
+                "raw": 7390,
+                "cumulative": null,
+                "display": "7390",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/77d1ed5f11aef8806f34.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2023-02-01",
+        "overview": null,
+        "overviews": [],
+        "overview_status": "無當日整體照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2023-02-01",
+              "raw": 5554,
+              "cumulative": null,
+              "display": "5554",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/0eaddaacd0380c79cf5c.jpg",
+              "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-02-01",
+                "raw": 5554,
+                "cumulative": null,
+                "display": "5554",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/0eaddaacd0380c79cf5c.jpg",
+                "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2023-02-01",
+              "raw": 7187,
+              "cumulative": null,
+              "display": "7187",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/7179a03e19645cfbe6b4.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "medium"
+            },
+            "readings": [
+              {
+                "date": "2023-02-01",
+                "raw": 7187,
+                "cumulative": null,
+                "display": "7187",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/7179a03e19645cfbe6b4.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2023-01-12",
+        "overview": {
+          "date": "2023-01-12",
+          "photo": "assets/e299fa591b8ad7ca0780.jpg"
+        },
+        "overviews": [],
+        "overview_status": "已選代表照",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2023-01-12",
+              "raw": 5473,
+              "cumulative": null,
+              "display": "5473",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/0518a5fcba411e0f7891.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2023-01-12",
+                "raw": 5473,
+                "cumulative": null,
+                "display": "5473",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/0518a5fcba411e0f7891.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2023-01-12",
+                "raw": 5473,
+                "cumulative": null,
+                "display": "5473",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/e299fa591b8ad7ca0780.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2023-01-12",
+              "raw": 7126,
+              "cumulative": null,
+              "display": "7126",
+              "confirmed": false,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/2a0e2600033cc322c09b.jpg",
+              "note": "累計值／圈數待核",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2023-01-12",
+                "raw": 7126,
+                "cumulative": null,
+                "display": "7126",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/2a0e2600033cc322c09b.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "closeup",
+                "confidence": "high"
+              },
+              {
+                "date": "2023-01-12",
+                "raw": 7126,
+                "cumulative": null,
+                "display": "7126",
+                "confirmed": false,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/e299fa591b8ad7ca0780.jpg",
+                "note": "累計值／圈數待核",
+                "photo_type": "overview",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "overview_photos": [
+      {
+        "date": "2025-07-03",
+        "photo": "assets/5acbab966acba9e5638b.jpg"
+      },
+      {
+        "date": "2026-10-31",
+        "photo": "assets/bdb020b47ecb5ee269e3.jpg"
+      },
+      {
+        "date": "2026-04-05",
+        "photo": "assets/cb00f77e1111a8817334.jpg"
+      },
+      {
+        "date": "2023-01-12",
+        "photo": "assets/e299fa591b8ad7ca0780.jpg"
+      },
+      {
+        "date": "2023-04-30",
+        "photo": "assets/77d1ed5f11aef8806f34.jpg"
+      },
+      {
+        "date": "2023-06-30",
+        "photo": "assets/49bdc89ac655b7c18b1b.jpg"
+      },
+      {
+        "date": "2023-10-21",
+        "photo": "assets/3437aea920989f2a9b10.jpg"
+      },
+      {
+        "date": "2024-07-05",
+        "photo": "assets/adffaaac2ee159985c8b.jpg"
+      },
+      {
+        "date": "2025-01-03",
+        "photo": "assets/ab02a6074d90bd59bb84.jpg"
+      },
+      {
+        "date": "2025-06-23",
+        "photo": "assets/54c69e441f5005f24c4b.jpg"
+      },
+      {
+        "date": "2025-07-03",
+        "photo": "assets/14fd869b9c5dd0dbc557.jpg"
+      },
+      {
+        "date": "2026-07-20",
+        "photo": "assets/8e5eb5f54f47d1d5cce9.jpg"
+      },
+      {
+        "date": "2026-07-20",
+        "photo": "assets/aa5b59b2613d1b049354.jpg"
+      },
+      {
+        "date": "2026-10-05",
+        "photo": "assets/28eaa95a67d97e8c8cbe.jpg"
+      },
+      {
+        "date": "2026-10-05",
+        "photo": "assets/8aa8bcf2762baeb92a3f.jpg"
+      },
+      {
+        "date": "2026-10-31",
+        "photo": "assets/c82d05401bb447abcf6b.jpg"
+      }
+    ],
+    "code": "XZ",
+    "name": "新莊透天",
+    "rooms": [
+      {
+        "room": "1A",
+        "start": {
+          "date": "2026-10-05",
+          "raw": 12025,
+          "cumulative": 12025,
+          "range": null,
+          "event_kind": "結算接續",
+          "photo": "assets/8aa8bcf2762baeb92a3f.jpg"
+        },
+        "end": {
+          "date": "2026-10-31",
+          "raw": 12136,
+          "cumulative": 12136,
+          "range": null,
+          "event_kind": "退租結算",
+          "photo": "assets/167b191016519a1ddc25.jpg"
+        },
+        "days": 26,
+        "days_method": "30/360",
+        "allowance_days": 180,
+        "allowance_half_year": 600,
+        "allowance": 86.66666666666667,
+        "rate_base": 4.5,
+        "rate_excess": 6.99,
+        "usage": 111,
+        "gross": 560,
+        "gross_range": null,
+        "usage_range": null,
+        "known_payment": 0,
+        "trial": 560,
+        "trial_range": null,
+        "final_due": null,
+        "status": "期間試算・待核對",
+        "notes": [
+          "依 2026-12-10 統一規則採每半年600度、每月30天(30/360)以日計算、額度內4.5元／額度外6.99元；原訂結算金額另列，不被整數新版覆寫。",
+          "本次僅試算2026-10-05之後的新期間；前次原訂款不再重複沖抵。",
+          "舊結算小數基線另保留，新段採用整數，衔接及前次實收仍待核對。",
+          "使用者確認2026年10月底退租，11月不列應收租金。",
+          "依目前照片期間暫算，入住、前次結清及收款資料補齊後再定案。",
+          "原始讀數與累計讀數分列；未確認的回繞或換錶不視為已證實。"
+        ],
+        "water": "本頁僅列電費試算。",
+        "payments": [],
+        "readings": [
+          {
+            "date": "2023-01-12",
+            "raw": 5473,
+            "cumulative": null,
+            "display": "5473",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/e299fa591b8ad7ca0780.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-01-12",
+            "raw": 5473,
+            "cumulative": null,
+            "display": "5473",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/0518a5fcba411e0f7891.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2023-02-01",
+            "raw": 5554,
+            "cumulative": null,
+            "display": "5554",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/0eaddaacd0380c79cf5c.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-04-30",
+            "raw": 6385,
+            "cumulative": null,
+            "display": "6385",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/77d1ed5f11aef8806f34.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2023-04-30",
+            "raw": 6385,
+            "cumulative": null,
+            "display": "6385",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/374a3fdfc327ee7d1ec4.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-06-30",
+            "raw": 7154,
+            "cumulative": null,
+            "display": "7154",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/49bdc89ac655b7c18b1b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-06-30",
+            "raw": 7154,
+            "cumulative": null,
+            "display": "7154",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/a78935d947d727edb166.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7546,
+            "cumulative": null,
+            "display": "7546",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/1d81f569d8dad759a64b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7546,
+            "cumulative": null,
+            "display": "7546",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3437aea920989f2a9b10.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7546,
+            "cumulative": null,
+            "display": "7546",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/f45765f1a685e4482855.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7546,
+            "cumulative": null,
+            "display": "7546",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/4c5fc1fb54bcf38ab8c9.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2024-01-04",
+            "raw": 7834,
+            "cumulative": null,
+            "display": "7834",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/bfb0e6e14230275f58b9.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-01-04",
+            "raw": 7834,
+            "cumulative": null,
+            "display": "7834",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/d36ae92a6db5a898889f.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-07-05",
+            "raw": 8539,
+            "cumulative": null,
+            "display": "8539",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/adffaaac2ee159985c8b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-07-05",
+            "raw": 8539,
+            "cumulative": null,
+            "display": "8539",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/7e6d0cbb9cf2b21ecc7e.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-10-09",
+            "raw": null,
+            "cumulative": null,
+            "display": "8970–8979",
+            "confirmed": false,
+            "range": [
+              8970,
+              8979
+            ],
+            "event_kind": "一般抄表",
+            "photo": "assets/3a45f396d8d94172365d.jpg",
+            "note": "讀數待辨識；累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2024-10-09",
+            "raw": 8927,
+            "cumulative": null,
+            "display": "8927",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/fa7f0113bd247aea9d07.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-01-03",
+            "raw": 9220,
+            "cumulative": null,
+            "display": "9220",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/ab02a6074d90bd59bb84.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-01-03",
+            "raw": 9220,
+            "cumulative": null,
+            "display": "9220",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3c15beea2318b312da18.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-06-23",
+            "raw": 9878,
+            "cumulative": null,
+            "display": "9878",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/54c69e441f5005f24c4b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-06-23",
+            "raw": 9878,
+            "cumulative": null,
+            "display": "9878",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/8bb88f262f64d637ccca.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2025-07-03",
+            "raw": 9919,
+            "cumulative": null,
+            "display": "9919",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/14fd869b9c5dd0dbc557.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-07-03",
+            "raw": null,
+            "cumulative": null,
+            "display": "",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/5acbab966acba9e5638b.jpg",
+            "note": "讀數待辨識；整數位數待核；表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2025-07-03",
+            "raw": 9919,
+            "cumulative": null,
+            "display": "9919",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/82cb5cfcc024531087ec.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-04-05",
+            "raw": 11256,
+            "cumulative": null,
+            "display": "11256",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/cb00f77e1111a8817334.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-04-05",
+            "raw": 11256,
+            "cumulative": null,
+            "display": "11256",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3bfceed92f0d95e030db.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 11702,
+            "cumulative": null,
+            "display": "11702",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/8e5eb5f54f47d1d5cce9.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 11702,
+            "cumulative": null,
+            "display": "11702",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3da6c0d865a54436706d.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 11702,
+            "cumulative": null,
+            "display": "11702",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/276636b469afac83742e.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 11702,
+            "cumulative": null,
+            "display": "11702",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/aa5b59b2613d1b049354.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 11702,
+            "cumulative": null,
+            "display": "11702",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/28eaa95a67d97e8c8cbe.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 11702,
+            "cumulative": null,
+            "display": "11702",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3dd8c898889f427bfb9f.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 12025,
+            "cumulative": null,
+            "display": "12025",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/8aa8bcf2762baeb92a3f.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 12025,
+            "cumulative": null,
+            "display": "12025",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/0c63779704a2655b9f4a.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-31",
+            "raw": 12136,
+            "cumulative": null,
+            "display": "12136",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/c82d05401bb447abcf6b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-10-31",
+            "raw": 12136,
+            "cumulative": null,
+            "display": "12136",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/bdb020b47ecb5ee269e3.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2026-10-31",
+            "raw": 12136,
+            "cumulative": null,
+            "display": "12136",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/167b191016519a1ddc25.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          }
+        ],
+        "monthly_prepayment_reference": null,
+        "monthly_prepayment_months_reference": null,
+        "monthly_prepayment_formula_reference": null,
+        "trial_after_formula_reference": null,
+        "formula_reference_range": null,
+        "finalized_amount": 6481,
+        "finalized_period": {
+          "start": "2025-07-03",
+          "end": "2026-10-05"
+        }
+      },
+      {
+        "room": "1B",
+        "start": {
+          "date": "2026-10-05",
+          "raw": 13669,
+          "cumulative": 13669,
+          "range": null,
+          "event_kind": "結算接續",
+          "photo": "assets/8aa8bcf2762baeb92a3f.jpg"
+        },
+        "end": {
+          "date": "2026-10-31",
+          "raw": 13831,
+          "cumulative": 13831,
+          "range": null,
+          "event_kind": "一般抄表",
+          "photo": "assets/f9a2c41af7d066c09ec7.jpg"
+        },
+        "days": 26,
+        "days_method": "30/360",
+        "allowance_days": 180,
+        "allowance_half_year": 600,
+        "allowance": 86.66666666666667,
+        "rate_base": 4.5,
+        "rate_excess": 6.99,
+        "usage": 162,
+        "gross": 917,
+        "gross_range": null,
+        "usage_range": null,
+        "known_payment": 0,
+        "trial": 917,
+        "trial_range": null,
+        "final_due": null,
+        "status": "期間試算・待核對",
+        "notes": [
+          "依 2026-12-10 統一規則採每半年600度、每月30天(30/360)以日計算、額度內4.5元／額度外6.99元；原訂結算金額另列，不被整數新版覆寫。",
+          "本次僅試算2026-10-05之後的新期間；前次原訂款不再重複沖抵。",
+          "舊結算小數基線另保留，新段採用整數，衔接及前次實收仍待核對。",
+          "使用者確認前次收費後改預繳；生效月份、金額及匯出帳戶對照待核，不依相同金額誤配1A。",
+          "依目前照片期間暫算，入住、前次結清及收款資料補齊後再定案。",
+          "原始讀數與累計讀數分列；未確認的回繞或換錶不視為已證實。"
+        ],
+        "water": "本頁僅列電費試算。",
+        "payments": [],
+        "readings": [
+          {
+            "date": "2023-01-12",
+            "raw": 7126,
+            "cumulative": null,
+            "display": "7126",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/e299fa591b8ad7ca0780.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-01-12",
+            "raw": 7126,
+            "cumulative": null,
+            "display": "7126",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/2a0e2600033cc322c09b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2023-02-01",
+            "raw": 7187,
+            "cumulative": null,
+            "display": "7187",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/7179a03e19645cfbe6b4.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-04-30",
+            "raw": 7390,
+            "cumulative": null,
+            "display": "7390",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/77d1ed5f11aef8806f34.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-04-30",
+            "raw": 7390,
+            "cumulative": null,
+            "display": "7390",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/5f9a652bad90f2fee972.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-06-30",
+            "raw": 7560,
+            "cumulative": null,
+            "display": "7560",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/49bdc89ac655b7c18b1b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-06-30",
+            "raw": 7560,
+            "cumulative": null,
+            "display": "7560",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/9b8c2579221c84b50b29.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7822,
+            "cumulative": null,
+            "display": "7822",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/1d81f569d8dad759a64b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7822,
+            "cumulative": null,
+            "display": "7822",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3437aea920989f2a9b10.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7822,
+            "cumulative": null,
+            "display": "7822",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/f45765f1a685e4482855.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2023-10-21",
+            "raw": 7822,
+            "cumulative": null,
+            "display": "7822",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/6fc0d2714210e1e4b4bb.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2024-01-04",
+            "raw": 8198,
+            "cumulative": null,
+            "display": "8198",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/bfb0e6e14230275f58b9.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-01-04",
+            "raw": 8198,
+            "cumulative": null,
+            "display": "8198",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/fdaa7019ca801254379a.jpg",
+            "note": "累計值／圈數待核；房號依同棟唯一表號對應，待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-07-05",
+            "raw": 9228,
+            "cumulative": null,
+            "display": "9228",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/adffaaac2ee159985c8b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2024-07-05",
+            "raw": 9228,
+            "cumulative": null,
+            "display": "9228",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/86a93aa70cfcfc32f018.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2024-07-05",
+            "raw": 92,
+            "cumulative": null,
+            "display": "92",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/7e6d0cbb9cf2b21ecc7e.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2024-10-09",
+            "raw": 9808,
+            "cumulative": null,
+            "display": "9808",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/3a45f396d8d94172365d.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2024-10-09",
+            "raw": 9808,
+            "cumulative": null,
+            "display": "9808",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/4c3d85b5a1ac2b19d78d.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-01-03",
+            "raw": 10159,
+            "cumulative": null,
+            "display": "10159",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/ab02a6074d90bd59bb84.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-01-03",
+            "raw": 10159,
+            "cumulative": null,
+            "display": "10159",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/17e38b41fe2b395b28c8.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-06-23",
+            "raw": 10948,
+            "cumulative": null,
+            "display": "10948",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/54c69e441f5005f24c4b.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-06-23",
+            "raw": 10948,
+            "cumulative": null,
+            "display": "10948",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/b895ab08d0cb602dfa8b.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2025-07-03",
+            "raw": 11004,
+            "cumulative": null,
+            "display": "11004",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/14fd869b9c5dd0dbc557.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-07-03",
+            "raw": 11004,
+            "cumulative": null,
+            "display": "11004",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/5acbab966acba9e5638b.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2025-07-03",
+            "raw": 11004,
+            "cumulative": null,
+            "display": "11004",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/718c2403343368863a98.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-04-05",
+            "raw": 12469,
+            "cumulative": null,
+            "display": "12469",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/cb00f77e1111a8817334.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-04-05",
+            "raw": 12469,
+            "cumulative": null,
+            "display": "12469",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/391b19a3198f6e1848f1.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 13100,
+            "cumulative": null,
+            "display": "13100",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/8e5eb5f54f47d1d5cce9.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 13100,
+            "cumulative": null,
+            "display": "13100",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/f8703f300a93359313cb.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 13100,
+            "cumulative": null,
+            "display": "13100",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/8627bee66a66371f2903.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-07-20",
+            "raw": 13100,
+            "cumulative": null,
+            "display": "13100",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/aa5b59b2613d1b049354.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 13100,
+            "cumulative": null,
+            "display": "13100",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/7a004891007c860411d8.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 13100,
+            "cumulative": null,
+            "display": "13100",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/28eaa95a67d97e8c8cbe.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 13667,
+            "cumulative": null,
+            "display": "13667",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/8aa8bcf2762baeb92a3f.jpg",
+            "note": "表號待核；累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-05",
+            "raw": 13667,
+            "cumulative": null,
+            "display": "13667",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/95c99bcc4e84538d544d.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-31",
+            "raw": 13831,
+            "cumulative": null,
+            "display": "13831",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/c82d05401bb447abcf6b.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "medium"
+          },
+          {
+            "date": "2026-10-31",
+            "raw": 13831,
+            "cumulative": null,
+            "display": "13831",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/bdb020b47ecb5ee269e3.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "overview",
+            "confidence": "low"
+          },
+          {
+            "date": "2026-10-31",
+            "raw": 13831,
+            "cumulative": null,
+            "display": "13831",
+            "confirmed": false,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/f9a2c41af7d066c09ec7.jpg",
+            "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          }
+        ],
+        "monthly_prepayment_reference": null,
+        "monthly_prepayment_months_reference": null,
+        "monthly_prepayment_formula_reference": null,
+        "trial_after_formula_reference": null,
+        "formula_reference_range": null,
+        "finalized_amount": 17375,
+        "finalized_period": {
+          "start": "2024-10-01",
+          "end": "2026-10-05"
+        }
+      }
+    ],
+    "notice": "本頁為查核試算，非最終繳款通知。可查看同棟各房讀數與計算，未確認款項不視為零。",
+    "days_method": "30/360"
+  }
+}
