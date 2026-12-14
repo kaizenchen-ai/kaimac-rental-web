@@ -1,9 +1,316 @@
 {
   "owner": false,
-  "updated_at": "2026-12-10T00:07:17.441074+08:00",
+  "updated_at": "2026-12-14",
   "live_url": "https://meter-8fb99a52273b1200.kaizenchen.chatgpt.site",
   "building": {
     "date_views": [
+      {
+        "date": "2026-12-13",
+        "overview": {
+          "date": "2026-12-13",
+          "photo": "assets/fa99e8e9591b6caa5c07.jpg",
+          "note": "2026-12-13 現場抄錶總覽"
+        },
+        "overviews": [
+          {
+            "date": "2026-12-13",
+            "photo": "assets/fa99e8e9591b6caa5c07.jpg",
+            "note": "2026-12-13 現場抄錶總覽"
+          },
+          {
+            "date": "2026-12-13",
+            "photo": "assets/bcdafc596795047a623b.jpg",
+            "note": "2026-12-13 現場抄錶總覽"
+          },
+          {
+            "date": "2026-12-13",
+            "photo": "assets/4facc1e2a869dd54abcb.jpg",
+            "note": "2026-12-13 現場抄錶總覽"
+          }
+        ],
+        "overview_status": "matched",
+        "rooms": [
+          {
+            "room": "1A",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 31551,
+              "cumulative": 31551,
+              "display": "31551",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/12529c74602f678dddd8.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 31551,
+                "cumulative": 31551,
+                "display": "31551",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/12529c74602f678dddd8.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "1B",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 17605,
+              "cumulative": 17605,
+              "display": "17605",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/b34ced9e908945728ceb.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 17605,
+                "cumulative": 17605,
+                "display": "17605",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/b34ced9e908945728ceb.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "1C",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 25008,
+              "cumulative": 25008,
+              "display": "25008",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/e29ab0ef438c18b18c13.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 25008,
+                "cumulative": 25008,
+                "display": "25008",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/e29ab0ef438c18b18c13.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "2A",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 22109,
+              "cumulative": 22109,
+              "display": "22109",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/725fe6f06e7ccc789f46.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 22109,
+                "cumulative": 22109,
+                "display": "22109",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/725fe6f06e7ccc789f46.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "2B",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 28467,
+              "cumulative": 28467,
+              "display": "28467",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/d2d70be700b62e39f36a.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 28467,
+                "cumulative": 28467,
+                "display": "28467",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/d2d70be700b62e39f36a.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "2C",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 18023,
+              "cumulative": 18023,
+              "display": "18023",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/2c8896e1db5e5376c9e3.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 18023,
+                "cumulative": 18023,
+                "display": "18023",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/2c8896e1db5e5376c9e3.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "3A",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 6335,
+              "cumulative": 6335,
+              "display": "6335",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/62388aee3666851e8a12.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 6335,
+                "cumulative": 6335,
+                "display": "6335",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/62388aee3666851e8a12.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "3B",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 32512,
+              "cumulative": 32512,
+              "display": "32512",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/121e51732ef1c8d0c4fb.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 32512,
+                "cumulative": 32512,
+                "display": "32512",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/121e51732ef1c8d0c4fb.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          },
+          {
+            "room": "3C",
+            "reading": {
+              "date": "2026-12-13",
+              "raw": 3925,
+              "cumulative": 3925,
+              "display": "3925",
+              "confirmed": true,
+              "range": null,
+              "event_kind": "一般抄表",
+              "photo": "assets/6bfe51305d79ec4e295f.jpg",
+              "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+              "photo_type": "closeup",
+              "confidence": "high"
+            },
+            "readings": [
+              {
+                "date": "2026-12-13",
+                "raw": 3925,
+                "cumulative": 3925,
+                "display": "3925",
+                "confirmed": true,
+                "range": null,
+                "event_kind": "一般抄表",
+                "photo": "assets/6bfe51305d79ec4e295f.jpg",
+                "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+                "photo_type": "closeup",
+                "confidence": "high"
+              }
+            ]
+          }
+        ]
+      },
       {
         "date": "2026-10-21",
         "overview": null,
@@ -5898,35 +6205,35 @@
           "photo": "assets/3185a22d0829cb54a60b.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 31330,
-          "cumulative": 31330,
+          "date": "2026-12-13",
+          "raw": 31551,
+          "cumulative": 31551,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/356f9dcc06d46df2ca24.jpg"
+          "photo": "assets/12529c74602f678dddd8.jpg"
         },
-        "days": 470,
+        "days": 522,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 1566.6666666666667,
+        "allowance": 1740.0,
         "rate_base": 4.5,
         "rate_excess": 6.99,
         "usage": null,
         "gross": null,
         "gross_range": [
-          16447,
-          16510
+          17560,
+          17623
         ],
         "usage_range": [
-          2911,
-          2920
+          3132,
+          3141
         ],
         "known_payment": 0,
         "trial": null,
         "trial_range": [
-          16447,
-          16510
+          17560,
+          17623
         ],
         "final_due": null,
         "status": "讀數／起算點待核對",
@@ -6175,6 +6482,19 @@
             "note": "累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "high"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 31551,
+            "cumulative": 31551,
+            "display": "31551",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/12529c74602f678dddd8.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -6199,35 +6519,35 @@
           "photo": "assets/30541196ac56132103c1.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 17329,
-          "cumulative": 17329,
+          "date": "2026-12-13",
+          "raw": 17605,
+          "cumulative": 17605,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/478e94c21ab24565f958.jpg"
+          "photo": "assets/b34ced9e908945728ceb.jpg"
         },
-        "days": 682,
+        "days": 734,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 2273.3333333333335,
+        "allowance": 2446.67,
         "rate_base": 4.5,
         "rate_excess": 6.99,
         "usage": null,
         "gross": null,
         "gross_range": [
-          21600,
-          21663
+          23098,
+          23161
         ],
         "usage_range": [
-          3900,
-          3909
+          4176,
+          4185
         ],
         "known_payment": 0,
         "trial": null,
         "trial_range": [
-          21600,
-          21663
+          23098,
+          23161
         ],
         "final_due": null,
         "status": "讀數／起算點待核對",
@@ -6493,6 +6813,19 @@
             "note": "累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "high"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 17605,
+            "cumulative": 17605,
+            "display": "17605",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/b34ced9e908945728ceb.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -6517,36 +6850,36 @@
           "photo": "assets/d3ed2189da36936582eb.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": null,
-          "cumulative": null,
-          "range": [
-            24760,
-            24769
-          ],
+          "date": "2026-12-13",
+          "raw": 25008,
+          "cumulative": 25008,
+          "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/344484bdb8a7be60a67d.jpg"
+          "photo": "assets/e29ab0ef438c18b18c13.jpg"
         },
-        "days": 589,
+        "days": 641,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 1963.3333333333333,
+        "allowance": 2136.67,
         "rate_base": 4.5,
         "rate_excess": 6.99,
         "usage": null,
         "gross": null,
         "gross_range": [
-          24896,
-          25651
+          26198,
+          26890
         ],
         "usage_range": [
-          4261,
-          4369
+          4509,
+          4608
         ],
         "known_payment": 0,
         "trial": null,
-        "trial_range": null,
+        "trial_range": [
+          26198,
+          26890
+        ],
         "final_due": null,
         "status": "讀數／起算點待核對",
         "notes": [
@@ -6811,6 +7144,19 @@
             "note": "讀數待辨識；累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "medium"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 25008,
+            "cumulative": 25008,
+            "display": "25008",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/e29ab0ef438c18b18c13.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -6832,26 +7178,26 @@
           "photo": "assets/5c8d5076fa221b6c31e3.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 21913,
-          "cumulative": 21913,
+          "date": "2026-12-13",
+          "raw": 22109,
+          "cumulative": 22109,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/400737a2e0403bff72cf.jpg"
+          "photo": "assets/725fe6f06e7ccc789f46.jpg"
         },
-        "days": 615,
+        "days": 667,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 2050.0,
+        "allowance": 2223.33,
         "rate_base": 4.5,
         "rate_excess": 6.99,
-        "usage": 1396,
-        "gross": 6282,
+        "usage": 1592,
+        "gross": 7164,
         "gross_range": null,
         "usage_range": null,
         "known_payment": 0,
-        "trial": 6282,
+        "trial": 7164,
         "trial_range": null,
         "final_due": null,
         "status": "期間試算・待核對",
@@ -7220,6 +7566,19 @@
             "note": "累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "high"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 22109,
+            "cumulative": 22109,
+            "display": "22109",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/725fe6f06e7ccc789f46.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -7241,26 +7600,26 @@
           "photo": "assets/1349990572048050cf32.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 27663,
-          "cumulative": 27663,
+          "date": "2026-12-13",
+          "raw": 28467,
+          "cumulative": 28467,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/8f274a92b0b711e8be4a.jpg"
+          "photo": "assets/d2d70be700b62e39f36a.jpg"
         },
-        "days": 684,
+        "days": 736,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 2280.0,
+        "allowance": 2453.33,
         "rate_base": 4.5,
         "rate_excess": 6.99,
-        "usage": 5730,
-        "gross": 34376,
+        "usage": 6534,
+        "gross": 39564,
         "gross_range": null,
         "usage_range": null,
         "known_payment": 0,
-        "trial": 34376,
+        "trial": 39564,
         "trial_range": null,
         "final_due": null,
         "status": "期間試算・待核對",
@@ -7659,6 +8018,19 @@
             "note": "累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "high"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 28467,
+            "cumulative": 28467,
+            "display": "28467",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/d2d70be700b62e39f36a.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -7683,38 +8055,35 @@
           "photo": "assets/aed35885d73c1e10623d.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": null,
-          "cumulative": null,
-          "range": [
-            17830,
-            17839
-          ],
+          "date": "2026-12-13",
+          "raw": 18023,
+          "cumulative": 18023,
+          "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/c64d3494327e251136e0.jpg"
+          "photo": "assets/2c8896e1db5e5376c9e3.jpg"
         },
-        "days": 682,
+        "days": 734,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 2273.3333333333335,
+        "allowance": 2446.67,
         "rate_base": 4.5,
         "rate_excess": 6.99,
         "usage": null,
         "gross": null,
         "gross_range": [
-          17693,
-          17819
+          18610,
+          18673
         ],
         "usage_range": [
-          3341,
-          3359
+          3534,
+          3543
         ],
         "known_payment": 0,
         "trial": null,
         "trial_range": [
-          17693,
-          17819
+          18610,
+          18673
         ],
         "final_due": null,
         "status": "讀數／起算點待核對",
@@ -8037,6 +8406,19 @@
             "note": "讀數待辨識；累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "medium"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 18023,
+            "cumulative": 18023,
+            "display": "18023",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/2c8896e1db5e5376c9e3.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -8058,26 +8440,26 @@
           "photo": "assets/94503aa42b7d9c547518.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 6172,
-          "cumulative": 6172,
+          "date": "2026-12-13",
+          "raw": 6335,
+          "cumulative": 6335,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/7ee7f664dcb9219231a7.jpg"
+          "photo": "assets/62388aee3666851e8a12.jpg"
         },
-        "days": 547,
+        "days": 599,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 1823.3333333333333,
+        "allowance": 1996.67,
         "rate_base": 4.5,
         "rate_excess": 6.99,
-        "usage": 1595,
-        "gross": 7178,
+        "usage": 1758,
+        "gross": 7911,
         "gross_range": null,
         "usage_range": null,
         "known_payment": 0,
-        "trial": 7178,
+        "trial": 7911,
         "trial_range": null,
         "final_due": null,
         "status": "期間試算・待核對",
@@ -8434,6 +8816,19 @@
             "note": "累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "medium"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 6335,
+            "cumulative": 6335,
+            "display": "6335",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/62388aee3666851e8a12.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -8455,26 +8850,26 @@
           "photo": "assets/4316a196711d86effc8b.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 32398,
-          "cumulative": 32398,
+          "date": "2026-12-13",
+          "raw": 32512,
+          "cumulative": 32512,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/0cfa70afe0aa4f1bd2c3.jpg"
+          "photo": "assets/121e51732ef1c8d0c4fb.jpg"
         },
-        "days": 682,
+        "days": 734,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 2273.3333333333335,
+        "allowance": 2446.67,
         "rate_base": 4.5,
         "rate_excess": 6.99,
-        "usage": 3647,
-        "gross": 19832,
+        "usage": 3761,
+        "gross": 20197,
         "gross_range": null,
         "usage_range": null,
         "known_payment": 2200,
-        "trial": 17632,
+        "trial": 17997,
         "trial_range": null,
         "final_due": null,
         "status": "期間試算・待核對",
@@ -8798,6 +9193,19 @@
             "note": "累計值／圈數待核",
             "photo_type": "closeup",
             "confidence": "high"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 32512,
+            "cumulative": 32512,
+            "display": "32512",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/121e51732ef1c8d0c4fb.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
+            "photo_type": "closeup",
+            "confidence": "high"
           }
         ],
         "monthly_prepayment_reference": null,
@@ -8819,26 +9227,26 @@
           "photo": "assets/ed5d36459ef0a69c7a11.jpg"
         },
         "end": {
-          "date": "2026-10-21",
-          "raw": 3923,
-          "cumulative": 3923,
+          "date": "2026-12-13",
+          "raw": 3925,
+          "cumulative": 3925,
           "range": null,
           "event_kind": "一般抄表",
-          "photo": "assets/f19a6d7df202669a07ca.jpg"
+          "photo": "assets/6bfe51305d79ec4e295f.jpg"
         },
-        "days": 682,
+        "days": 734,
         "days_method": "30/360",
         "allowance_days": 180,
         "allowance_half_year": 600,
-        "allowance": 2273.3333333333335,
+        "allowance": 2446.67,
         "rate_base": 4.5,
         "rate_excess": 6.99,
-        "usage": 2088,
-        "gross": 9396,
+        "usage": 2090,
+        "gross": 9405,
         "gross_range": null,
         "usage_range": null,
         "known_payment": 2061,
-        "trial": 7335,
+        "trial": 7344,
         "trial_range": null,
         "final_due": null,
         "status": "期間試算・待核對",
@@ -9206,6 +9614,19 @@
             "event_kind": "一般抄表",
             "photo": "assets/f19a6d7df202669a07ca.jpg",
             "note": "累計值／圈數待核",
+            "photo_type": "closeup",
+            "confidence": "high"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": 3925,
+            "cumulative": 3925,
+            "display": "3925",
+            "confirmed": true,
+            "range": null,
+            "event_kind": "一般抄表",
+            "photo": "assets/6bfe51305d79ec4e295f.jpg",
+            "note": "2026-12-13 現場抄錶（個位數整數 floor 核對完成）",
             "photo_type": "closeup",
             "confidence": "high"
           }
